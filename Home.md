@@ -1,27 +1,21 @@
 # DataWeave - Pace University Capstone Project
 
-Distributed AI Framework for Semantic CSV Mapping & Deterministic Data Aggregation
+A Distributed Dual-Agent Framework for Semantic CSV Mapping and Deterministic Data Aggregation
 
 ---
 
 # Project Description
 
-DataWeave is a distributed, dual-agent AI system designed to automate schema inference, safe joins, and aggregation of fragmented CSV datasets.
+DataWeave is a distributed dual-agent AI framework that automates semantic schema mapping and deterministic aggregation of fragmented CSV datasets.
 
-In enterprise environments, data often resides in inconsistent and poorly documented CSV files. Manual schema mapping is labor-intensive, and existing LLM-based tools frequently hallucinate join logic or fail to preserve row-count integrity.
+Enterprise data often exists in inconsistent and poorly documented CSV files. Manual schema alignment is time-consuming, and single-agent LLM workflows frequently hallucinate join logic or produce unsafe transformations.
 
-DataWeave solves this by separating semantic reasoning from deterministic execution:
+DataWeave addresses this by separating semantic reasoning from deterministic execution:
 
-- Architect Agent (Mapper) infers schema relationships and generates ER diagrams.
-- Engineer Agent (Aggregator) executes validated joins and enforces strict mathematical invariants.
+- **Architect Agent (Mapper)** infers schema relationships and generates ER diagrams and a standardized data dictionary.
+- **Engineer Agent (Aggregator)** translates validated mappings into executable transformation logic while enforcing strict mathematical invariants to preserve data integrity.
 
-The system integrates Human-in-the-Loop validation checkpoints and runs on a distributed multi-node GPU architecture to ensure enterprise-grade reliability.
-
-Invariant enforced:
-
-```
-R_final ≤ R_source1 × R_source2
-```
+The system integrates Human-in-the-Loop validation checkpoints and operates within a distributed multi-node environment to ensure reliability and scalability.
 
 ---
 
@@ -79,25 +73,39 @@ R_final ≤ R_source1 × R_source2
 
 # Project Design
 
-### Dual-Agent Architecture
+## Dual-Agent Architecture
 
-Architect Agent (Mapper):
-- Profiles CSV headers and sample data
-- Identifies primary and foreign keys
-- Generates Mermaid.js ER Diagram
-- Produces standardized Data Dictionary
+DataWeave separates semantic reasoning from deterministic execution to improve reliability and reduce hallucinations in automated data integration workflows.
 
-Engineer Agent (Aggregator):
-- Converts mapping logic into Python (Polars/Pandas)
-- Performs schema casting
-- Executes joins and deduplication
-- Enforces deterministic invariant validation
+### Architect Agent (Mapper)
 
-### Distributed Infrastructure
+- Profiles CSV schemas and sample rows  
+- Infers primary–foreign key relationships  
+- Generates a Mermaid.js Entity Relationship Diagram (ERD)  
+- Produces a standardized data dictionary  
 
-- Primary Node (Inference): RTX 5070 Ti + Quantized gpt-oss-20b via vLLM + Docker
-- Secondary Node (Control & UI): Streamlit Dashboard + Orchestration
-- Networking: Tailscale + FastAPI + Uvicorn
+The Architect focuses solely on semantic modeling and relationship inference.
+
+---
+
+### Engineer Agent (Aggregator)
+
+- Translates validated mappings into Python transformation code (Polars/Pandas)  
+- Performs schema casting, joins, and aggregation  
+- Produces a cleaned dataset and validation report  
+
+The Engineer executes transformations under strict deterministic safeguards.
+
+---
+
+## Deterministic Validation
+
+To prevent unsafe joins and unintended row explosions, the Engineer Agent enforces the following invariant during aggregation:
+
+```
+R_final ≤ R_source1 × R_source2
+
+```
 
 ---
 
@@ -140,28 +148,43 @@ Docker
 
 ---
 
-## ML & Data Processing
+## Data Processing & Validation
 
 <table>
 <tr>
 
-<td align="center" width="140">
+<td align="center" width="150">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="45"/><br/>
 Pandas
 </td>
 
-<td align="center" width="140">
+<td align="center" width="150">
 <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/polars.svg" height="45"/><br/>
 Polars
 </td>
 
-<td align="center" width="140">
-<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/openai.svg" height="45"/><br/>
-gpt-oss-20b
+<td align="center" width="150">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45"/><br/>
+Pydantic
 </td>
 
-<td align="center" width="140">
-<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/docker.svg" height="45"/><br/>
+</tr>
+</table>
+
+---
+
+## LLM Inference (Local)
+
+<table>
+<tr>
+
+<td align="center" width="180">
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/huggingface.svg" height="45"/><br/>
+Quantized Open-Source LLM
+</td>
+
+<td align="center" width="150">
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/nvidia.svg" height="45"/><br/>
 vLLM
 </td>
 
@@ -170,24 +193,49 @@ vLLM
 
 ---
 
-## Infrastructure & Networking
+## Storage
 
 <table>
 <tr>
 
-<td align="center" width="140">
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="45"/><br/>
+PostgreSQL
+</td>
+
+<td align="center" width="160">
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/sqlite.svg" height="45"/><br/>
+SQLite
+</td>
+
+</tr>
+</table>
+
+---
+
+## Infrastructure & Deployment
+
+<table>
+<tr>
+
+<td align="center" width="150">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="45"/><br/>
+Docker
+</td>
+
+<td align="center" width="150">
 <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/tailscale.svg" height="45"/><br/>
 Tailscale
 </td>
 
-<td align="center" width="140">
+<td align="center" width="150">
 <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/uvicorn.svg" height="45"/><br/>
 Uvicorn
 </td>
 
-<td align="center" width="140">
+<td align="center" width="150">
 <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/nvidia.svg" height="45"/><br/>
-RTX 5070 Ti
+NVIDIA GPU (Local Inference Node)
 </td>
 
 </tr>
@@ -200,14 +248,9 @@ RTX 5070 Ti
 <table>
 <tr>
 
-<td align="center" width="140">
+<td align="center" width="160">
 <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/streamlit.svg" height="45"/><br/>
 Streamlit
-</td>
-
-<td align="center" width="140">
-<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/gradio.svg" height="45"/><br/>
-Gradio
 </td>
 
 </tr>
@@ -215,7 +258,7 @@ Gradio
 
 ---
 
-## Tools
+## Collaboration & Development Tools
 
 <table>
 <tr>
@@ -242,8 +285,8 @@ Jira
 
 </tr>
 </table>
-</div>
 
+</div>
 
 ---
 
@@ -253,22 +296,26 @@ Jira
 
 ## Presentations (Sprint Reviews)
 
-1. [Watch Sprint 1 Presentation Video](PASTE_VIDEO_LINK_HERE)  
-1a. [View Sprint 1 Presentation Slides as PDF](PASTE_PDF_LINK_HERE)  
-1b. [Download Sprint 1 Presentation Slides as PowerPoint](PASTE_PPT_LINK_HERE)
+### Sprint 0
+
+0a. [Watch Sprint 0 Presentation Video](#cs691---spring-2026-deliverables) | [Click here to download mp4 file](#cs691---spring-2026-deliverables)  
+0b. [View Sprint 0 Presentation Slides as PDF](#cs691---spring-2026-deliverables) | [Download Sprint 0 Presentation Slides as PowerPoint](#cs691---spring-2026-deliverables)
 
 ---
 
-## Sprint Burndown Charts and Completed Tasks
+## Sprint Planning
 
-1. [Sprint 0 Completed Tasks](Sprint-0)  
+ [Watch Sprint 1 Planning Video](#cs691---spring-2026-deliverables) | [Click here to download mp4 file](#cs691---spring-2026-deliverables)
+
+## Retrospectives
+
+ [Watch Sprint 0 Retrospective Video](#cs691---spring-2026-deliverables) | [Click here to download mp4 file](#cs691---spring-2026-deliverables)
 
 ---
 
 ## Team Working Agreement
 
-[Team Working Agreement as PDF](PASTE_PDF_LINK_HERE)  
-[Download Team Working Agreement as Word Document](PASTE_WORD_LINK_HERE)
+[Team Working Agreement as PDF](#cs691---spring-2026-deliverables) | [Team Working Agreement as Word Document](#cs691---spring-2026-deliverables)
 
 ---
 
@@ -278,7 +325,7 @@ Jira
 
 ## Product Personas
 
-- [Persona 1 – Data Engineer](Persona-1)  
-- [Persona 2 – BI Analyst](Persona-2)
-- [Persona 3](Persona-3)
+- [Persona 1 – Data Engineer](#additional-project-artifacts)  
+- [Persona 2 – BI Analyst](#additional-project-artifacts)
+- [Persona 3](#additional-project-artifacts)
 
