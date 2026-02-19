@@ -27,7 +27,7 @@ The system integrates Human-in-the-Loop validation checkpoints and operates with
 
 <td align="center" width="33%" style="padding: 20px; vertical-align: top;">
 <div style="height: 300px; display: flex; align-items: center; justify-content: center;">
-<img src="https://github.com/user-attachments/assets/dc32ffc8-f007-4f69-940f-b5caa6b94b04"
+<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Tenzing.jpeg"
      style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
 </div>
 <br/>
@@ -39,7 +39,7 @@ AI Engineer – Engineer Agent
 
 <td align="center" width="33%" style="padding: 20px; vertical-align: top;">
 <div style="height: 300px; display: flex; align-items: center; justify-content: center;">
-<img src="https://github.com/user-attachments/assets/59f5984f-6693-445a-8ea4-45871880f8ff"
+<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Orges.jpeg"
      style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
 </div>
 <br/>
@@ -51,7 +51,7 @@ AI Engineer – Architect Agent
 
 <td align="center" width="33%" style="padding: 20px; vertical-align: top;">
 <div style="height: 300px; display: flex; align-items: center; justify-content: center;">
-<img src="https://github.com/user-attachments/assets/ab1f2455-519a-4317-8d28-580eb456df14"
+<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Kushwanth.jpeg"
      style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
 </div>
 <br/>
@@ -66,7 +66,7 @@ Frontend / Dashboard Engineer
 
 <td align="center" width="33%" style="padding: 20px; vertical-align: top;">
 <div style="height: 300px; display: flex; align-items: center; justify-content: center;">
-<img src="https://github.com/user-attachments/assets/52be6955-fdbb-40e7-89f5-5e910bb14d10"
+<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Priya.jpg"
      style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
 </div>
 <br/>
@@ -78,19 +78,19 @@ DevOps & Infrastructure Engineer
 
 <td align="center" width="33%" style="padding: 20px; vertical-align: top;">
 <div style="height: 300px; display: flex; align-items: center; justify-content: center;">
-<img src="https://github.com/user-attachments/assets/60500f57-81cf-4e1c-b891-bb69c127b358"
+<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Shreya.png"
      style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
 </div>
 <br/>
 <b>Shreya Kuvalekar</b><br/>
 (<a href="mailto:sk96858n@pace.edu">sk96858n@pace.edu</a>)<br/>
 (<a href="mailto:shreyakuvalekar2000@gmail.com">shreyakuvalekar2000@gmail.com</a>)<br/>
-Scrum Master / Frontend & Dashboard Engineer
+Scrum Master/Tech Lead & System Architect
 </td>
 
 <td align="center" width="33%" style="padding: 20px; vertical-align: top;">
 <div style="height: 300px; display: flex; align-items: center; justify-content: center;">
-<img src="https://github.com/user-attachments/assets/a10cd976-3078-4ce0-9878-9eeb24a676fb"
+<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Meghana.jpeg"
      style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
 </div>
 <br/>
@@ -333,7 +333,7 @@ Jira
 ### Sprint 0
 
 0a. [Watch Sprint 0 Presentation Video](#cs691---spring-2026-deliverables) | [Click here to download mp4 file](#cs691---spring-2026-deliverables)  
-0b. [View Sprint 0 Presentation Slides as PDF](#cs691---spring-2026-deliverables) | [Download Sprint 0 Presentation Slides as PowerPoint](#cs691---spring-2026-deliverables)
+0b. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%200%20Presentation.pdf) | [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/S2026A-Team2/raw/master/Documents/Powerpoint_Presentations/Sprint%200%20Presentation.pptx)
 
 ---
 
@@ -349,7 +349,7 @@ Jira
 
 ## Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/user-attachments/files/25421623/Team_Working_Agreement.pdf) | [Download Team Working Agreement as Word Document](https://github.com/user-attachments/files/25421626/Team_Working_Agreement.docx)
+[Team Working Agreement as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Team_Working_Agreement/Team_Working_Agreement.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/S2026A-Team2/raw/master/Documents/Team_Working_Agreement/Team_Working_Agreement.docx)
 
 ---
 
@@ -359,6 +359,6 @@ Jira
 
 ## Product Personas
 
-- [Persona 1 – Senior Data Engineer](https://github.com/user-attachments/assets/1cb9e953-243e-41e2-bfb6-0d9b86e268b4) 
-- [Persona 2 – BI Analyst](https://github.com/user-attachments/assets/1542291c-ff60-4376-8c2e-a2834edc0be2)
-- [Persona 3 - CTO](https://github.com/user-attachments/assets/c33e7ab4-a019-4e7e-aba5-fe94c535a6d2)
+- [Persona 1 – Senior Data Engineer](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Personas/Persona_1_Senior_Data_Engineer.jpg) 
+- [Persona 2 – BI Analyst](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Personas/Persona_2_BI_Analyst.jpg)
+- [Persona 3 - CTO](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Personas/Persona_3_CTO.jpg)
