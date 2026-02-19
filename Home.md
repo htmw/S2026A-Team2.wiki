@@ -21,51 +21,85 @@ The system integrates Human-in-the-Loop validation checkpoints and operates with
 
 # Team Members
 
-<table>
+
+<table width="100%" style="border-collapse: collapse;">
 <tr>
-<td align="center" width="220">
-<img src="UPLOAD_IMAGE_LINK" width="140"/><br/><br/>
+
+<td align="center" width="33%" style="padding: 20px; vertical-align: top;">
+<div style="height: 300px; display: flex; align-items: center; justify-content: center;">
+<img src="https://github.com/user-attachments/assets/dc32ffc8-f007-4f69-940f-b5caa6b94b04"
+     style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
+</div>
+<br/>
 <b>Tenzing Salaka</b><br/>
-<br/>
-<a href="mailto:ts59793n@pace.edu">ts59793n@pace.edu</a>
+(<a href="mailto:ts59793n@pace.edu">ts59793n@pace.edu</a>)<br/>
+(<a href="mailto:salakatenzing@gmail.com">salakatenzing@gmail.com</a>)<br/>
+AI Engineer – Engineer Agent
 </td>
 
-<td align="center" width="220">
-<img src="UPLOAD_IMAGE_LINK" width="140"/><br/><br/>
+<td align="center" width="33%" style="padding: 20px; vertical-align: top;">
+<div style="height: 300px; display: flex; align-items: center; justify-content: center;">
+<img src="https://github.com/user-attachments/assets/59f5984f-6693-445a-8ea4-45871880f8ff"
+     style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
+</div>
+<br/>
 <b>Orges Velia</b><br/>
-<br/>
-<a href="ov44993n@pace.edu">ov44993n@pace.edu</a>
+(<a href="mailto:ov44993n@pace.edu">ov44993n@pace.edu</a>)<br/>
+(<a href="mailto:orges.velia@gmail.com">orges.velia@gmail.com</a>)<br/>
+AI Engineer – Architect Agent
 </td>
 
-<td align="center" width="220">
-<img src="UPLOAD_IMAGE_LINK" width="140"/><br/><br/>
-<b>Kushwanth Reddy Nomula</b><br/>
+<td align="center" width="33%" style="padding: 20px; vertical-align: top;">
+<div style="height: 300px; display: flex; align-items: center; justify-content: center;">
+<img src="https://github.com/user-attachments/assets/ab1f2455-519a-4317-8d28-580eb456df14"
+     style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
+</div>
 <br/>
-<a href="mailto:kn51033n@pace.edu">kn51033n@pace.edu</a>
+<b>Kushwanth Reddy Nomula</b><br/>
+(<a href="mailto:kn51033n@pace.edu">kn51033n@pace.edu</a>)<br/>
+(<a href="mailto:kushwanthreddy1359@gmail.com">kushwanthreddy1359@gmail.com</a>)<br/>
+Frontend / Dashboard Engineer
 </td>
 </tr>
 
 <tr>
-<td align="center" width="220">
-<img src="UPLOAD_IMAGE_LINK" width="140"/><br/><br/>
+
+<td align="center" width="33%" style="padding: 20px; vertical-align: top;">
+<div style="height: 300px; display: flex; align-items: center; justify-content: center;">
+<img src="https://github.com/user-attachments/assets/52be6955-fdbb-40e7-89f5-5e910bb14d10"
+     style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
+</div>
+<br/>
 <b>Priya Prajapati</b><br/>
-<br/>
-<a href="mailto:pp21781n@pace.edu">pp21781n@pace.edu</a>
+(<a href="mailto:pp21781n@pace.edu">pp21781n@pace.edu</a>)<br/>
+(<a href="mailto:priyaprajapati001@outlook.com">priyaprajapati001@outlook.com</a>)<br/>
+DevOps & Infrastructure Engineer
 </td>
 
-<td align="center" width="220">
-<img src="UPLOAD_IMAGE_LINK" width="140"/><br/><br/>
+<td align="center" width="33%" style="padding: 20px; vertical-align: top;">
+<div style="height: 300px; display: flex; align-items: center; justify-content: center;">
+<img src="https://github.com/user-attachments/assets/cfd1341d-09c2-460f-90ae-dcc2ba0c2fd1"
+     style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
+</div>
+<br/>
 <b>Shreya Kuvalekar</b><br/>
-<br/>
-<a href="mailto:sk96858n@pace.edu">sk96858n@pace.edu</a>
+(<a href="mailto:sk96858n@pace.edu">sk96858n@pace.edu</a>)<br/>
+(<a href="mailto:shreyakuvalekar2000@gmail.com">shreyakuvalekar2000@gmail.com</a>)<br/>
+Scrum Master / Frontend & Dashboard Engineer
 </td>
 
-<td align="center" width="220">
-<img src="UPLOAD_IMAGE_LINK" width="140"/><br/><br/>
-<b>Meghana Ventrapragada</b><br/>
+<td align="center" width="33%" style="padding: 20px; vertical-align: top;">
+<div style="height: 300px; display: flex; align-items: center; justify-content: center;">
+<img src="https://github.com/user-attachments/assets/a10cd976-3078-4ce0-9878-9eeb24a676fb"
+     style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
+</div>
 <br/>
-<a href="mailto:mv89683n@pace.edu">mv89683n@pace.edu</a>
+<b>Meghana Ventrapragada</b><br/>
+(<a href="mailto:mv89683n@pace.edu">mv89683n@pace.edu</a>)<br/>
+(<a href="mailto:meghana19saisree@gmail.com">meghana19saisree@gmail.com</a>)<br/>
+Backend & Data Engineer
 </td>
+
 </tr>
 </table>
 
