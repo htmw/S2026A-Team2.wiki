@@ -1,4 +1,4 @@
-# DataWeave - Pace University Capstone Project
+# DataWeaver - Pace University Capstone Project
 
 A Distributed Dual-Agent Framework for Semantic CSV Mapping and Deterministic Data Aggregation
 
@@ -6,11 +6,11 @@ A Distributed Dual-Agent Framework for Semantic CSV Mapping and Deterministic Da
 
 # Project Description
 
-DataWeave is a distributed dual-agent AI framework that automates semantic schema mapping and deterministic aggregation of fragmented CSV datasets.
+DataWeaver is a distributed dual-agent AI framework that automates semantic schema mapping and deterministic aggregation of fragmented CSV datasets.
 
 Enterprise data often exists in inconsistent and poorly documented CSV files. Manual schema alignment is time-consuming, and single-agent LLM workflows frequently hallucinate join logic or produce unsafe transformations.
 
-DataWeave addresses this by separating semantic reasoning from deterministic execution:
+DataWeaver addresses this by separating semantic reasoning from deterministic execution:
 
 - **Architect Agent (Mapper)** infers schema relationships and generates ER diagrams and a standardized data dictionary.
 - **Engineer Agent (Aggregator)** translates validated mappings into executable transformation logic while enforcing strict mathematical invariants to preserve data integrity.
@@ -78,7 +78,7 @@ DevOps & Infrastructure Engineer
 
 <td align="center" width="33%" style="padding: 20px; vertical-align: top;">
 <div style="height: 300px; display: flex; align-items: center; justify-content: center;">
-<img src="https://github.com/user-attachments/assets/cfd1341d-09c2-460f-90ae-dcc2ba0c2fd1"
+<img src="https://github.com/user-attachments/assets/60500f57-81cf-4e1c-b891-bb69c127b358"
      style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
 </div>
 <br/>
@@ -109,7 +109,7 @@ Backend & Data Engineer
 
 ## Dual-Agent Architecture
 
-DataWeave separates semantic reasoning from deterministic execution to improve reliability and reduce hallucinations in automated data integration workflows.
+DataWeaver separates semantic reasoning from deterministic execution to improve reliability and reduce hallucinations in automated data integration workflows.
 
 ### Architect Agent (Mapper)
 
@@ -349,7 +349,7 @@ Jira
 
 ## Team Working Agreement
 
-[Team Working Agreement as PDF](#cs691---spring-2026-deliverables) | [Team Working Agreement as Word Document](#cs691---spring-2026-deliverables)
+[Team Working Agreement as PDF](https://github.com/user-attachments/files/25421623/Team_Working_Agreement.pdf) | [Download Team Working Agreement as Word Document](https://github.com/user-attachments/files/25421626/Team_Working_Agreement.docx)
 
 ---
 
@@ -359,7 +359,6 @@ Jira
 
 ## Product Personas
 
-- [Persona 1 – Data Engineer](#additional-project-artifacts)  
-- [Persona 2 – BI Analyst](#additional-project-artifacts)
-- [Persona 3](#additional-project-artifacts)
-
+- [Persona 1 – Senior Data Engineer](https://github.com/user-attachments/assets/1cb9e953-243e-41e2-bfb6-0d9b86e268b4) 
+- [Persona 2 – BI Analyst](https://github.com/user-attachments/assets/1542291c-ff60-4376-8c2e-a2834edc0be2)
+- [Persona 3 - CTO](https://github.com/user-attachments/assets/c33e7ab4-a019-4e7e-aba5-fe94c535a6d2)
