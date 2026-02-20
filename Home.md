@@ -333,23 +333,23 @@ Jira
 ### Sprint 0
 
 0a. [Watch Sprint 0 Presentation Video](#cs691---spring-2026-deliverables) | [Click here to download mp4 file](#cs691---spring-2026-deliverables)  
-0b. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%200%20Presentation.pdf) | [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/S2026A-Team2/raw/master/Documents/Powerpoint_Presentations/Sprint%200%20Presentation.pptx)
+0b. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%200%20Presentation.pdf) | [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%200%20Presentation.pptx)
 
 ---
 
 ## Sprint Planning
 
- [Watch Sprint 1 Planning Video](#cs691---spring-2026-deliverables) | [Click here to download mp4 file](#cs691---spring-2026-deliverables)
+ [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=h5b5GSU978Y) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Planning/Sprint_1_Planning.mp4)
 
 ## Retrospectives
 
- [Watch Sprint 0 Retrospective Video](#cs691---spring-2026-deliverables) | [Click here to download mp4 file](#cs691---spring-2026-deliverables)
+ [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=X5ZnPRGdv4w) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Retrospectives/Sprint_0_Retrospective.mp4)
 
 ---
 
 ## Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Team_Working_Agreement/Team_Working_Agreement.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/S2026A-Team2/raw/master/Documents/Team_Working_Agreement/Team_Working_Agreement.docx)
+[Team Working Agreement as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Team_Working_Agreement/Team_Working_Agreement.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Team_Working_Agreement/Team_Working_Agreement.docx)
 
 ---
 
