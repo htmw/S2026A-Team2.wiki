@@ -332,7 +332,7 @@ Jira
 
 ### Sprint 0
 
-0a. [Watch Sprint 0 Presentation Video](#cs691---spring-2026-deliverables) | [Click here to download mp4 file](#cs691---spring-2026-deliverables)  
+0a. [Watch Sprint 0 Presentation Video Part 1](https://www.youtube.com/watch?v=eGARNyculCY) | [Watch Sprint 0 Presentation Video Part 2](https://www.youtube.com/watch?v=H7Zk0RvFS0o) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Presentations/Sprint_0_Presentation.mp4)  
 0b. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%200%20Presentation.pdf) | [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%200%20Presentation.pptx)
 
 ---
