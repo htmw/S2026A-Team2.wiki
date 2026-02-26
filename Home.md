@@ -331,25 +331,58 @@ Jira
 ## Presentations (Sprint Reviews)
 
 ### Sprint 0
-
 0a. [Watch Sprint 0 Presentation Video Part 1](https://www.youtube.com/watch?v=eGARNyculCY) | [Watch Sprint 0 Presentation Video Part 2](https://www.youtube.com/watch?v=H7Zk0RvFS0o) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Presentations/Sprint_0_Presentation.mp4)  
 0b. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%200%20Presentation.pdf) | [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%200%20Presentation.pptx)
+### Sprint 1
+1a. [ Watch Deliverable 1 Presentation Video ]() | [Click here to download mp4 file]()
+
+1b. [View Deliverable 1 Presentation Slide as PDF]() | [Download Deliverable 1 Presentation Slides as PowerPoint]()
+
+1c. [Link to Prototype]()
+
+1d. [Watch Sprint 1 Demo]() | [Click here to download mp4 file]()
+
+1e. [Sprint 1 Front-End Source Code]() | [Sprint 1 Back-End Source Code]()
+
+---
+
+## Sprint Burndown Charts and Completed Tasks
+
+### Sprint 0
+1. [Completed Tasks]()
+### Sprint 1
+1. [Sprint 1 Burndown Chart]() | [Sprint 1 Completed Tasks]()
 
 ---
 
 ## Sprint Planning
 
+### Sprint 1
  [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=h5b5GSU978Y) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Planning/Sprint_1_Planning.mp4)
+### Sprint 2
+ [Watch Sprint 2 Planning Video]() | [Click here to download mp4 file]()
+
+---
 
 ## Retrospectives
 
+### Sprint 0
  [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=X5ZnPRGdv4w) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Retrospectives/Sprint_0_Retrospective.mp4)
+### Sprint 1
+  [Watch Sprint 1 Retrospective Video]() | [Click here to download mp4 file]()
 
 ---
 
 ## Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Team_Working_Agreement/Team_Working_Agreement.pdf) | [Download Team Working Agreement as Word Document](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Team_Working_Agreement/Team_Working_Agreement.docx)
+
+---
+
+## Architecture Diagram
+
+[Conceptual Diagram]()
+[Sequence Diagram]()
 
 ---
 
@@ -362,3 +395,22 @@ Jira
 - [Persona 1 – Senior Data Engineer](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Personas/Persona_1_Senior_Data_Engineer.jpg) 
 - [Persona 2 – BI Analyst](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Personas/Persona_2_BI_Analyst.jpg)
 - [Persona 3 - CTO](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Personas/Persona_3_CTO.jpg)
+
+---
+
+## User Stories and Acceptance Criteria Sprint wise
+
+### Sprint 1
+
+[View User Stories Spreadsheet as PDF]() | [Download View Test Cases as Excel Workbook]()
+
+---
+
+## Application Test Cases
+
+### Sprint 1
+
+[View Test Cases Spreadsheet as PDF]() | [Download Test Cases as Excel Workbook]()
+
+---
+
