@@ -360,7 +360,7 @@ Jira
 ### Sprint 1
  [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=h5b5GSU978Y) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Planning/Sprint_1_Planning.mp4)
 ### Sprint 2
- [Watch Sprint 2 Planning Video]() | [Click here to download mp4 file]()
+ [Watch Sprint 2 Planning Video](https://youtu.be/otrLGfIixWE?si=cOW8FXrOqOGJJQc1) | [Click here to download mp4 file]()
 
 ---
 
@@ -369,7 +369,7 @@ Jira
 ### Sprint 0
  [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=X5ZnPRGdv4w) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Retrospectives/Sprint_0_Retrospective.mp4)
 ### Sprint 1
-  [Watch Sprint 1 Retrospective Video]() | [Click here to download mp4 file]()
+  [Watch Sprint 1 Retrospective Video](https://youtu.be/0C4W9Kb-X_E?si=QSAmUDH0FjgQuB7g) | [Click here to download mp4 file]()
 
 ---
 
