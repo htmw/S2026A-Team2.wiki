@@ -349,9 +349,9 @@ Jira
 ## Sprint Burndown Charts and Completed Tasks
 
 ### Sprint 0
-1. [Completed Tasks]()
+1. [Completed Tasks](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/BurndownChart_CompletedTasks/Sprint0-CompletedTasks.png)
 ### Sprint 1
-1. [Sprint 1 Burndown Chart]() | [Sprint 1 Completed Tasks]()
+1. [Sprint 1 Burndown Chart](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/BurndownChart_CompletedTasks/BurndownChart1.jpg) | [Sprint 1 Completed Tasks](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/BurndownChart_CompletedTasks/Sprint_1_CompletedTasks.jpg)
 
 ---
 
@@ -381,8 +381,9 @@ Jira
 
 ## Architecture Diagram
 
-[Conceptual Diagram]()
-[Sequence Diagram]()
+[Architecture Diagram](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Diagrams/DataWeave_ArchitectureDiagram.jpg)
+[Conceptual Diagram](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Diagrams/DataWeave_ConceptualDiagram.jpg)
+[Sequence Diagram](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Diagrams/DataWeave_SequenceDiagram.jpg)
 
 ---
 
@@ -402,7 +403,7 @@ Jira
 
 ### Sprint 1
 
-[View User Stories Spreadsheet as PDF]() | [Download View Test Cases as Excel Workbook]()
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/UserStories_AcceptanceCriteria/UserStories_Sprint_1.pdf) | [Download View Test Cases as Excel Workbook](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/UserStories_AcceptanceCriteria/UserStories_Sprint_1.xlsx)
 
 ---
 
@@ -410,7 +411,7 @@ Jira
 
 ### Sprint 1
 
-[View Test Cases Spreadsheet as PDF]() | [Download Test Cases as Excel Workbook]()
+[View Test Cases Spreadsheet as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/Application_TestCases/TestCases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/Application_TestCases/TestCases.xlsx)
 
 ---
 
