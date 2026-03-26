@@ -416,7 +416,9 @@ Jira
 ## Architecture Diagram
 
 [Architecture Diagram](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Diagrams/DataWeave_ArchitectureDiagram.jpg)
+
 [Conceptual Diagram](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Diagrams/DataWeave_ConceptualDiagram.jpg)
+
 [Sequence Diagram](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Diagrams/DataWeave_SequenceDiagram.jpg)
 
 ---
