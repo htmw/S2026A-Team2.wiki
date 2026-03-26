@@ -73,7 +73,7 @@ Frontend / Dashboard Engineer
 <b>Priya Prajapati</b><br/>
 (<a href="mailto:pp21781n@pace.edu">pp21781n@pace.edu</a>)<br/>
 (<a href="mailto:priyaprajapati001@outlook.com">priyaprajapati001@outlook.com</a>)<br/>
-DevOps & Infrastructure Engineer
+Backend Developer/Product Owner
 </td>
 
 <td align="center" width="33%" style="padding: 20px; vertical-align: top;">
@@ -107,28 +107,62 @@ Backend & Data Engineer
 
 # Project Design
 
-## Dual-Agent Architecture
+## Multi-Agent Architecture
 
-DataWeaver separates semantic reasoning from deterministic execution to improve reliability and reduce hallucinations in automated data integration workflows.
+DataWeave separates semantic reasoning, data validation, and deterministic execution to improve reliability and reduce hallucinations in automated data integration workflows.
 
-### Architect Agent (Mapper)
+Instead of relying on a single pipeline, the system uses multiple specialized agents that handle different stages of data processing while working together in a coordinated flow.
 
-- Profiles CSV schemas and sample rows  
-- Infers primary–foreign key relationships  
-- Generates a Mermaid.js Entity Relationship Diagram (ERD)  
-- Produces a standardized data dictionary  
+### Architect Agent(Mapper)
+
+- Profiles CSV schemas and sample rows
+- Infers primary–foreign key relationships
+- Generates a Mermaid.js Entity Relationship Diagram (ERD)
+- Produces a standardized data dictionary
 
 The Architect focuses solely on semantic modeling and relationship inference.
 
 ---
 
-### Engineer Agent (Aggregator)
+### Data Quality Agent (Validator)
 
-- Translates validated mappings into Python transformation code (Polars/Pandas)  
-- Performs schema casting, joins, and aggregation  
-- Produces a cleaned dataset and validation report  
+- Analyzes datasets for missing values, duplicates, and inconsistencies
+- Computes dataset health metrics
+- Flags data quality issues before processing
+- Ensures input data meets validation requirements
 
 The Engineer executes transformations under strict deterministic safeguards.
+
+---
+
+### Decision Agent (Coordinator)
+
+- Maintains a timeline of agent decisions and actions
+- Evaluates outputs from other agents
+- Determines whether to proceed, retry, or require validation
+- Coordinates the flow between agents
+
+The Decision Agent controls the workflow and improves transparency
+
+---
+
+### Engineer Agent (Aggregator)
+
+- Translates validated mappings into Python transformation code (Polars/Pandas)
+- Performs schema casting, joins, and aggregation
+- Produces a cleaned dataset and validation report
+
+The Decision Agent controls the workflow and improves transparency
+
+---
+
+### Reporting Agent (Documentation)
+
+- Generates transformation summaries and logs
+- Produces final data dictionary and outputs
+- Supports downstream analytics and reporting
+
+The Reporting Agent focuses on documentation and usability of results.
 
 ---
 
@@ -360,7 +394,7 @@ Jira
 ### Sprint 1
  [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=h5b5GSU978Y) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Planning/Sprint_1_Planning.mp4)
 ### Sprint 2
- [Watch Sprint 2 Planning Video](https://youtu.be/otrLGfIixWE?si=cOW8FXrOqOGJJQc1) | [Click here to download mp4 file]()
+ [Watch Sprint 2 Planning Video](https://youtu.be/otrLGfIixWE?si=cOW8FXrOqOGJJQc1) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Planning/DataWeaver_Sprint2_Planning.mp4)
 
 ---
 
@@ -369,7 +403,7 @@ Jira
 ### Sprint 0
  [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=X5ZnPRGdv4w) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Retrospectives/Sprint_0_Retrospective.mp4)
 ### Sprint 1
-  [Watch Sprint 1 Retrospective Video](https://youtu.be/0C4W9Kb-X_E?si=QSAmUDH0FjgQuB7g) | [Click here to download mp4 file]()
+  [Watch Sprint 1 Retrospective Video](https://youtu.be/0C4W9Kb-X_E?si=QSAmUDH0FjgQuB7g) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Retrospectives/DataWeaver_Sprint1_Retrospective.mp4)
 
 ---
 
@@ -403,7 +437,7 @@ Jira
 
 ### Sprint 1
 
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/UserStories_AcceptanceCriteria/UserStories_Sprint_1.pdf) | [Download View Test Cases as Excel Workbook](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/UserStories_AcceptanceCriteria/UserStories_Sprint_1.xlsx)
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/UserStories_AcceptanceCriteria/UserStories_Sprint_1.pdf) | [Download User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/UserStories_AcceptanceCriteria/UserStories_Sprint_1.xlsx)
 
 ---
 
