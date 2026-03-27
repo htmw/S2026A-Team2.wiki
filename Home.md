@@ -85,7 +85,7 @@ Backend Developer/Product Owner
 <b>Shreya Kuvalekar</b><br/>
 (<a href="mailto:sk96858n@pace.edu">sk96858n@pace.edu</a>)<br/>
 (<a href="mailto:shreyakuvalekar2000@gmail.com">shreyakuvalekar2000@gmail.com</a>)<br/>
-Scrum Master/Tech Lead & System Architect
+Scrum Master/Frontend Developer / System Architect
 </td>
 
 <td align="center" width="33%" style="padding: 20px; vertical-align: top;">
