@@ -368,13 +368,13 @@ Jira
 0a. [Watch Sprint 0 Presentation Video Part 1](https://www.youtube.com/watch?v=eGARNyculCY) | [Watch Sprint 0 Presentation Video Part 2](https://www.youtube.com/watch?v=H7Zk0RvFS0o) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Presentations/Sprint_0_Presentation.mp4)  
 0b. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%200%20Presentation.pdf) | [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%200%20Presentation.pptx)
 ### Sprint 1
-1a. [ Watch Deliverable 1 Presentation Video ]() | [Click here to download mp4 file]()
+1a. [ Watch Deliverable 1 Presentation Video ](https://www.youtube.com/watch?v=Bl9FYVuRFWI) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Presentations/Sprint_1_Presentation.mp4)
 
 1b. [View Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%201%20Presentation.pdf) | [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%201%20Presentation.pptx)
 
-1c. [Link to Prototype]()
+1c. [Link to Prototype](https://youtu.be/KrNmakw1fQU)
 
-1d. [Watch Sprint 1 Demo]() | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Demos/Sprint%201%20Demo.mp4)
+1d. [Watch Sprint 1 Demo](https://youtu.be/KrNmakw1fQU) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Demos/Sprint%201%20Demo.mp4)
 
 1e. [Sprint 1 Front-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/frontend) | [Sprint 1 Back-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/backend)
 
