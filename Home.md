@@ -370,13 +370,13 @@ Jira
 ### Sprint 1
 1a. [ Watch Deliverable 1 Presentation Video ]() | [Click here to download mp4 file]()
 
-1b. [View Deliverable 1 Presentation Slide as PDF]() | [Download Deliverable 1 Presentation Slides as PowerPoint]()
+1b. [View Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%201%20Presentation.pdf) | [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%201%20Presentation.pptx)
 
 1c. [Link to Prototype]()
 
-1d. [Watch Sprint 1 Demo]() | [Click here to download mp4 file]()
+1d. [Watch Sprint 1 Demo]() | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Demos/Sprint%201%20Demo.mp4)
 
-1e. [Sprint 1 Front-End Source Code]() | [Sprint 1 Back-End Source Code]()
+1e. [Sprint 1 Front-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/frontend) | [Sprint 1 Back-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/backend)
 
 ---
 
