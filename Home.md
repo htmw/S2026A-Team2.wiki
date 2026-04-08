@@ -358,6 +358,16 @@ Jira
 
 ---
 
+# DataWeaver Final Artifacts
+
+## Application Manuals
+
+### DataWeaver Technical Paper
+
+  [View Technical Paper as PDF]() | [Download Technical Paper as Word Document]()
+
+---
+
 # CS691 - Spring 2026 Deliverables
 
 ---
@@ -378,14 +388,26 @@ Jira
 
 1e. [Sprint 1 Front-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/frontend) | [Sprint 1 Back-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/backend)
 
+### Sprint 2
+
+2a. [Watch Sprint 2 Presentation Video]() | [Click here to download mp4 file]()
+
+2b. [View Sprint 2 Presentation Slide as PDF]() | [Download Deliverable 1 Presentation Slides as PowerPoint]()
+
+2c. [Watch Sprint 2 Demo]() | [Click here to download mp4 file]()
+
+2d. [Sprint 2 Front-End Source Code]() | [Sprint 2 Back-End Source Code]()
+
 ---
 
 ## Sprint Burndown Charts and Completed Tasks
 
 ### Sprint 0
-1. [Completed Tasks](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/BurndownChart_CompletedTasks/Sprint0-CompletedTasks.png)
+[Completed Tasks](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/BurndownChart_CompletedTasks/Sprint0-CompletedTasks.png)
 ### Sprint 1
-1. [Sprint 1 Burndown Chart](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/BurndownChart_CompletedTasks/BurndownChart1.jpg) | [Sprint 1 Completed Tasks](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/BurndownChart_CompletedTasks/Sprint_1_CompletedTasks.jpg)
+[Sprint 1 Burndown Chart](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/BurndownChart_CompletedTasks/BurndownChart1.jpg) | [Sprint 1 Completed Tasks](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/BurndownChart_CompletedTasks/Sprint_1_CompletedTasks.jpg)
+### Sprint 2
+[Sprint 2 Burndown Chart]() | [Sprint 2 Completed Tasks]()
 
 ---
 
@@ -395,6 +417,8 @@ Jira
  [Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=h5b5GSU978Y) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Planning/Sprint_1_Planning.mp4)
 ### Sprint 2
  [Watch Sprint 2 Planning Video](https://youtu.be/otrLGfIixWE?si=cOW8FXrOqOGJJQc1) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Planning/DataWeaver_Sprint2_Planning.mp4)
+### Sprint 3
+ [Watch Sprint 3 Planning Video]() | [Click here to download mp4 file]()
 
 ---
 
@@ -404,6 +428,8 @@ Jira
  [Watch Sprint 0 Retrospective Video](https://www.youtube.com/watch?v=X5ZnPRGdv4w) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Retrospectives/Sprint_0_Retrospective.mp4)
 ### Sprint 1
   [Watch Sprint 1 Retrospective Video](https://youtu.be/0C4W9Kb-X_E?si=QSAmUDH0FjgQuB7g) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Retrospectives/DataWeaver_Sprint1_Retrospective.mp4)
+### Sprint 2
+  [Watch Sprint 2 Retrospective Video]() | [Click here to download mp4 file]()
 
 ---
 
@@ -441,6 +467,10 @@ Jira
 
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/UserStories_AcceptanceCriteria/UserStories_Sprint_1.pdf) | [Download User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/UserStories_AcceptanceCriteria/UserStories_Sprint_1.xlsx)
 
+### Sprint 2
+
+[View User Stories Spreadsheet as PDF]() | [Download User Stories Spreadsheet as Excel Workbook]()
+
 ---
 
 ## Application Test Cases
@@ -448,6 +478,10 @@ Jira
 ### Sprint 1
 
 [View Test Cases Spreadsheet as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/Application_TestCases/TestCases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/Application_TestCases/TestCases.xlsx)
+
+### Sprint 2
+
+[View Test Cases Spreadsheet as PDF]() | [Download Test Cases as Excel Workbook]()
 
 ---
 
