@@ -481,7 +481,7 @@ Jira
 
 ### Sprint 2
 
-[View Test Cases Spreadsheet as PDF]() | [Download Test Cases as Excel Workbook]()
+[View Test Cases Spreadsheet as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%202/Application_TestCases/TestCases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%202/Application_TestCases/TestCases.xlsx)
 
 ---
 
