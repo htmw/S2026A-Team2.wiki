@@ -364,7 +364,7 @@ Jira
 
 ### DataWeaver Technical Paper
 
-  [View Technical Paper as PDF]() | [Download Technical Paper as Word Document]()
+  [View Technical Paper as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Manuals/Technical_Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Manuals/Technical_Paper.docx)
 
 ---
 
