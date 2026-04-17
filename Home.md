@@ -418,7 +418,7 @@ Jira
 ### Sprint 2
  [Watch Sprint 2 Planning Video](https://youtu.be/otrLGfIixWE?si=cOW8FXrOqOGJJQc1) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Planning/DataWeaver_Sprint2_Planning.mp4)
 ### Sprint 3
- [Watch Sprint 3 Planning Video]() | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Planning/DataWeaver_Sprin_3_Planning.mp4)
+ [Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=NSCFi8j6vmA) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Planning/DataWeaver_Sprin_3_Planning.mp4)
 
 ---
 
@@ -429,7 +429,7 @@ Jira
 ### Sprint 1
   [Watch Sprint 1 Retrospective Video](https://youtu.be/0C4W9Kb-X_E?si=QSAmUDH0FjgQuB7g) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Retrospectives/DataWeaver_Sprint1_Retrospective.mp4)
 ### Sprint 2
-  [Watch Sprint 2 Retrospective Video]() | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Retrospectives/DataWeaver_Sprint2_Retrospective.mp4)
+  [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=lG571pDmPTo) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Retrospectives/DataWeaver_Sprint2_Retrospective.mp4)
 
 ---
 
