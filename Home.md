@@ -73,7 +73,7 @@ Frontend / Dashboard Engineer
 <b>Priya Prajapati</b><br/>
 (<a href="mailto:pp21781n@pace.edu">pp21781n@pace.edu</a>)<br/>
 (<a href="mailto:priyaprajapati001@outlook.com">priyaprajapati001@outlook.com</a>)<br/>
-Backend Developer/Product Owner
+Backend Developer
 </td>
 
 <td align="center" width="33%" style="padding: 20px; vertical-align: top;">
@@ -390,7 +390,7 @@ Jira
 
 ### Sprint 2
 
-2a. [Watch Sprint 2 Presentation Video]() | [Click here to download mp4 file]()
+2a. [Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=3QCLjPdkHws) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Presentations/Sprint_2_Presentation.mp4)
 
 2b. [View Sprint 2 Presentation Slide as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%202%20Presentation.pdf) | [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%202%20Presentation.pptx)
 
