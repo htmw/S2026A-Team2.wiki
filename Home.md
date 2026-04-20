@@ -360,7 +360,23 @@ Jira
 
 # DataWeaver Final Artifacts
 
+##  Final MVP Demo
+
+[Watch MVP Demo Video]() | [Download MVP Demo Video]()
+
 ## Application Manuals
+
+### User Manual
+
+[View User Manual as PDF]() | [Download User Manual as Word Document]()
+
+### Deployment Manual
+
+[View Deployment Manual as PDF]() | [Download Deployment Manual as Word Document]()
+
+### API Documentation
+
+[ View API Documentation as PDF]() | [](Download API Documentation as Word Document)
 
 ### DataWeaver Technical Paper
 
@@ -392,11 +408,23 @@ Jira
 
 2a. [Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=3QCLjPdkHws) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Presentations/Sprint_2_Presentation.mp4)
 
-2b. [View Sprint 2 Presentation Slide as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%202%20Presentation.pdf) | [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%202%20Presentation.pptx)
+2b. [View Sprint 2 Presentation Slide as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%202%20Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%202%20Presentation.pptx)
 
 2c. [Watch Sprint 2 Demo](https://www.youtube.com/watch?v=dc_Q-s9_zL0) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Demos/Sprint%202%20Demo.mkv)
 
 2d. [Sprint 2 Front-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/backend)
+
+---
+
+### Sprint 3
+
+3a. [Watch Sprint 3 Presentation Video]() | [Click here to download mp4 file]()
+
+3b. [View Sprint 3 Presentation Slide as PDF]() | [Download Deliverable 3 Presentation Slides as PowerPoint]()
+
+3c. [Watch Sprint 3 Demo]() | [Click here to download mp4 file]()
+
+3d. [Sprint 3 Front-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/backend)
 
 ---
 
