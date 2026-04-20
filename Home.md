@@ -422,7 +422,7 @@ Jira
 
 3b. [View Sprint 3 Presentation Slide as PDF]() | [Download Deliverable 3 Presentation Slides as PowerPoint]()
 
-3c. [Watch Sprint 3 Demo]() | [Click here to download mp4 file]()
+3c. [Watch MVP Demo]() | [Click here to download mp4 file]()
 
 3d. [Sprint 3 Front-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/backend)
 
@@ -436,6 +436,8 @@ Jira
 [Sprint 1 Burndown Chart](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/BurndownChart_CompletedTasks/BurndownChart1.jpg) | [Sprint 1 Completed Tasks](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%201/BurndownChart_CompletedTasks/Sprint_1_CompletedTasks.jpg)
 ### Sprint 2
 [Sprint 2 Burndown Chart](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%202/BurndownChart_CompletedTasks/BurndownChart2.jpg) | [Sprint 2 Completed Tasks](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%202/BurndownChart_CompletedTasks/Sprint_2_CompletedTasks.jpg)
+### Sprint 3
+[Sprint 3 Burndown Chart]() | [Sprint 3 Completed Tasks]()
 
 ---
 
@@ -458,6 +460,8 @@ Jira
   [Watch Sprint 1 Retrospective Video](https://youtu.be/0C4W9Kb-X_E?si=QSAmUDH0FjgQuB7g) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Retrospectives/DataWeaver_Sprint1_Retrospective.mp4)
 ### Sprint 2
   [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=lG571pDmPTo) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Retrospectives/DataWeaver_Sprint2_Retrospective.mp4)
+### Sprint 3
+  [Watch Sprint 3 Retrospective Video]() | [Click here to download mp4 file]()
 
 ---
 
@@ -499,6 +503,10 @@ Jira
 
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%202/UserStories_AcceptanceCriteria/UserStories_Sprint_2.pdf) | [Download User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%202/UserStories_AcceptanceCriteria/UserStories_Sprint_2.xlsx)
 
+### Sprint 3
+
+[View User Stories Spreadsheet as PDF]() | [Download User Stories Spreadsheet as Excel Workbook]()
+
 ---
 
 ## Application Test Cases
@@ -510,6 +518,10 @@ Jira
 ### Sprint 2
 
 [View Test Cases Spreadsheet as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%202/Application_TestCases/TestCases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%202/Application_TestCases/TestCases.xlsx)
+
+### Sprint 3
+
+[View Test Cases Spreadsheet as PDF]() | [Download Test Cases as Excel Workbook]()
 
 ---
 
