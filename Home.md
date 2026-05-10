@@ -376,7 +376,7 @@ Jira
 
 ### API Documentation
 
-[ View API Documentation as PDF]() | [](Download API Documentation as Word Document)
+[View API Documentation as PDF]() | [Download API Documentation as Word Document]()
 
 ### DataWeaver Technical Paper
 
