@@ -437,7 +437,7 @@ Jira
 ### Sprint 2
 [Sprint 2 Burndown Chart](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%202/BurndownChart_CompletedTasks/BurndownChart2.jpg) | [Sprint 2 Completed Tasks](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%202/BurndownChart_CompletedTasks/Sprint_2_CompletedTasks.jpg)
 ### Sprint 3
-[Sprint 3 Burndown Chart]() | [Sprint 3 Completed Tasks]()
+[Sprint 3 Burndown Chart](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%203/BurndownChart_CompletedTasks/BurndownChart3.jpg) | [Sprint 3 Completed Tasks](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%203/BurndownChart_CompletedTasks/Sprint_3_CompletedTasks.jpg)
 
 ---
 
@@ -505,7 +505,7 @@ Jira
 
 ### Sprint 3
 
-[View User Stories Spreadsheet as PDF]() | [Download User Stories Spreadsheet as Excel Workbook]()
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%203/UserStories_AcceptanceCriteria/UserStories_Sprint_3.pdf) | [Download User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%203/UserStories_AcceptanceCriteria/UserStories_Sprint_3.xlsx)
 
 ---
 
