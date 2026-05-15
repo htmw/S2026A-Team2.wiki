@@ -420,7 +420,7 @@ Jira
 
 3a. [Watch Sprint 3 Presentation Video]() | [Click here to download mp4 file]()
 
-3b. [View Sprint 3 Presentation Slide as PDF]() | [Download Deliverable 3 Presentation Slides as PowerPoint]()
+3b. [View Sprint 3 Presentation Slide as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%203%20Presentation.pdf) | [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%203%20Presentation.pptx)
 
 3c. [Watch MVP Demo]() | [Click here to download mp4 file]()
 
