@@ -368,11 +368,11 @@ Jira
 
 ### User Manual
 
-[View User Manual as PDF]() | [Download User Manual as Word Document]()
+[View User Manual as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/User_Manual/DataWeaver_UserManual.pdf) | [Download User Manual as Word Document](https://github.com/htmw/S2026A-Team2/blob/master/Documents/User_Manual/DataWeaver_UserManual.docx)
 
 ### Deployment Manual
 
-[View Deployment Manual as PDF]() | [Download Deployment Manual as Word Document]()
+[View Deployment Manual as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Deployment_Manual/DataWaever_DeploymentManual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Deployment_Manual/DataWaever_DeploymentManual.docx)
 
 ### API Documentation
 
