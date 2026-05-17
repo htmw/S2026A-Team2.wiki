@@ -27,7 +27,7 @@ The system integrates Human-in-the-Loop validation checkpoints and operates with
 
 <td align="center" width="33%" style="padding: 20px; vertical-align: top;">
 <div style="height: 300px; display: flex; align-items: center; justify-content: center;">
-<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Tenzing.jpeg"
+<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Tenzing.jpg"
      style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
 </div>
 <br/>
@@ -39,7 +39,7 @@ AI Engineer – Engineer Agent
 
 <td align="center" width="33%" style="padding: 20px; vertical-align: top;">
 <div style="height: 300px; display: flex; align-items: center; justify-content: center;">
-<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Orges.jpeg"
+<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Orges.jpg"
      style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
 </div>
 <br/>
@@ -51,7 +51,7 @@ AI Engineer – Architect Agent
 
 <td align="center" width="33%" style="padding: 20px; vertical-align: top;">
 <div style="height: 300px; display: flex; align-items: center; justify-content: center;">
-<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Kushwanth.jpeg"
+<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Kushwanth.jpg"
      style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
 </div>
 <br/>
@@ -78,7 +78,7 @@ Backend Developer
 
 <td align="center" width="33%" style="padding: 20px; vertical-align: top;">
 <div style="height: 300px; display: flex; align-items: center; justify-content: center;">
-<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Shreya.png"
+<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Shreya.jpg"
      style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
 </div>
 <br/>
@@ -90,7 +90,7 @@ Scrum Master/Frontend Developer / System Architect
 
 <td align="center" width="33%" style="padding: 20px; vertical-align: top;">
 <div style="height: 300px; display: flex; align-items: center; justify-content: center;">
-<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Meghana.jpeg"
+<img src="https://github.com/htmw/S2026A-Team2/blob/master/Documents/Images/Team_Members/Meghana.jpg"
      style="max-height: 100%; max-width: 100%; object-fit: cover; border-radius: 10px;" />
 </div>
 <br/>
