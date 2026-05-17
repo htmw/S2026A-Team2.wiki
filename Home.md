@@ -420,7 +420,7 @@ Jira
 
 3c. [Watch MVP Demo](https://www.youtube.com/watch?v=RaEkpCxTns8) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Demos/Final%20MVP%20Demo.mp4)
 
-3d. [Sprint 3 Front-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/backend)
+3d. [Sprint 3 Front-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/frontend) | [Sprint 3 Back-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/backend)
 
 ---
 
