@@ -374,10 +374,6 @@ Jira
 
 [View Deployment Manual as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Deployment_Manual/DataWaever_DeploymentManual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Deployment_Manual/DataWaever_DeploymentManual.docx)
 
-### API Documentation
-
-[View API Documentation as PDF]() | [Download API Documentation as Word Document]()
-
 ### DataWeaver Technical Paper
 
   [View Technical Paper as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Manuals/Technical_Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Manuals/Technical_Paper.docx)
@@ -418,7 +414,7 @@ Jira
 
 ### Sprint 3
 
-3a. [Watch Sprint 3 Presentation Video]() | [Click here to download mp4 file]()
+3a. [Watch Sprint 3 Presentation Video](https://www.youtube.com/watch?v=GIPpTZuN7UY) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Presentations/Sprint_3_Presentation.mp4)
 
 3b. [View Sprint 3 Presentation Slide as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%203%20Presentation.pdf) | [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%203%20Presentation.pptx)
 
@@ -461,7 +457,7 @@ Jira
 ### Sprint 2
   [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=lG571pDmPTo) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Retrospectives/DataWeaver_Sprint2_Retrospective.mp4)
 ### Sprint 3
-  [Watch Sprint 3 Retrospective Video]() | [Click here to download mp4 file]()
+  [Watch Sprint 3 Retrospective Video](https://www.youtube.com/watch?v=Skuc45-qqkQ) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Retrospectives/DataWeaver_Sprint3_Retrospective.mp4)
 
 ---
 
@@ -521,7 +517,7 @@ Jira
 
 ### Sprint 3
 
-[View Test Cases Spreadsheet as PDF]() | [Download Test Cases as Excel Workbook]()
+[View Test Cases Spreadsheet as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%203/Application_TestCases/TestCases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Sprint%203/Application_TestCases/TestCases.xlsx)
 
 ---
 
