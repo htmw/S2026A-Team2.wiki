@@ -362,7 +362,7 @@ Jira
 
 ##  Final MVP Demo
 
-[Watch MVP Demo Video]() | [Download MVP Demo Video]()
+[Watch MVP Demo Video](https://www.youtube.com/watch?v=RaEkpCxTns8) | [Download MVP Demo Video](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Demos/Final%20MVP%20Demo.mp4)
 
 ## Application Manuals
 
@@ -418,7 +418,7 @@ Jira
 
 3b. [View Sprint 3 Presentation Slide as PDF](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%203%20Presentation.pdf) | [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Powerpoint_Presentations/Sprint%203%20Presentation.pptx)
 
-3c. [Watch MVP Demo]() | [Click here to download mp4 file]()
+3c. [Watch MVP Demo](https://www.youtube.com/watch?v=RaEkpCxTns8) | [Click here to download mp4 file](https://github.com/htmw/S2026A-Team2/blob/master/Documents/Videos/Demos/Final%20MVP%20Demo.mp4)
 
 3d. [Sprint 3 Front-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/S2026A-Team2/tree/master/backend)
 
